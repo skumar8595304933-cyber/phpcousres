@@ -20,8 +20,8 @@ if ($name === "" || $email === "" || $password === "" || $address === "") {
 $hashedPassword = password_hash($password, PASSWORD_DEFAULT);
 
 if (insertStudent($database, $name, $email, $hashedPassword, $address)) {
-    echo "Registration successful";
+    header("Location: ../index.php");
+    exit;
 } else {
     echo "Registration failed";
 }
-

@@ -30,7 +30,10 @@
         <textarea name="address" rows="4" cols="30" placeholder="Enter your address"></textarea>
 
         <br><br>
+        <button>
+                    <a href="./view/allusers.php">view users</a>
 
+        </button>
         <button type="submit">Submit</button>
 
     </form>
