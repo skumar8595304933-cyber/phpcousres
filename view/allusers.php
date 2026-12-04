@@ -1,5 +1,5 @@
 <?php
-require_once "./model/query.php";
+require_once "../model/query.php";
 
 $result = getalldata($database);
 ?>
@@ -15,7 +15,9 @@ $result = getalldata($database);
 </head>
 
 <body class="container mt-5">
-
+   <a href="../index.php" class="btn btn-danger btn-sm">
+                            Home
+                        </a>
 <div class="border rounded-3 overflow-auto">
 
     <table class="table table-striped mb-0">
