@@ -53,7 +53,7 @@ $result = getalldata($database);
                             Edit
                         </a>
 
-                        <a href="delete.php?id=<?php echo $row['id']; ?>" class="btn btn-danger btn-sm">
+                        <a href="../controller/form.php?id=<?php echo $row['id']; ?>" class="btn btn-danger btn-sm">
                             Delete
                         </a>
                     </td>
